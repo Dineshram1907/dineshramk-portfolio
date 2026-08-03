@@ -1,0 +1,16 @@
+{
+  "name": "Dineshram K — Product Designer Portfolio",
+  "short_name": "Dineshram K",
+  "description": "Product Designer focused on intuitive user experiences, scalable interfaces, and meaningful visual identities.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAFAF7",
+  "theme_color": "#FAFAF7",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml"
+    }
+  ]
+}

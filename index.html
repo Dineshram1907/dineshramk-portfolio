@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dineshram K • Product Designer & UI/UX Designer</title>
+  <meta name="description" content="Dineshram K is a Product Designer and UI/UX Designer based in Bengaluru, focused on intuitive user experiences, scalable interfaces, and meaningful visual identities.">
+  <meta name="keywords" content="Dineshram K, Product Designer, UI/UX Designer, Brand Identity, Responsive Website UI, Bengaluru, B.Tech IT, Figma, Design Systems">
+  <meta name="theme-color" content="#FAFAF7">
+
+  <link rel="icon" type="image/svg+xml" href="./public/favicon.svg">
+  <link rel="manifest" href="./public/site.webmanifest">
+  <link rel="canonical" href="https://dineshram.design/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dineshram.design/">
+  <meta property="og:title" content="Dineshram K • Product Designer Portfolio">
+  <meta property="og:description" content="Designing thoughtful digital products. Product Designer focused on intuitive user experiences, scalable interfaces, and meaningful visual identities.">
+  <meta property="og:image" content="./src/assets/dineshram-portrait.jpg">
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dineshram K • Product Designer Portfolio">
+  <meta name="twitter:description" content="Designing thoughtful digital products. Product Designer focused on intuitive user experiences, scalable interfaces, and meaningful visual identities.">
+  <meta name="twitter:image" content="./src/assets/dineshram-portrait.jpg">
+
+  <!-- Structured Metadata (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Dineshram K",
+    "jobTitle": "Product Designer",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Bengaluru",
+      "addressRegion": "Karnataka",
+      "addressCountry": "India"
+    },
+    "email": "dinesh54321ram@gmail.com",
+    "sameAs": [
+      "https://linkedin.com/in/dinesh-ram-8b0402250",
+      "https://dribbble.com/Itz_dinesh"
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts: Inter & Geist Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./src/styles/main.css">
+</head>
+<body>
+
+  <!-- Main Container Layout -->
+  <main id="app">
+    <section id="hero"></section>
+    <section id="about"></section>
+    <section id="projects"></section>
+    <section id="explorations"></section>
+    <section id="process"></section>
+    <section id="skills"></section>
+    <section id="experience"></section>
+    <section id="contact"></section>
+  </main>
+
+  <!-- Case Study Deep Dive Modal -->
+  <div id="case-study-modal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-container">
+      <div class="modal-header">
+        <div style="font-weight: 600; font-size: var(--text-sm); color: var(--text-primary);">Product Design Case Study</div>
+        <button class="modal-close-btn" aria-label="Close modal">✕ ESC</button>
+      </div>
+      <div class="modal-body" id="case-study-modal-body">
+        <!-- Dynamically Populated -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Visual Exploration Detail Modal -->
+  <div id="exploration-modal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-container">
+      <div class="modal-header">
+        <div style="font-weight: 600; font-size: var(--text-sm); color: var(--text-primary);">Visual Exploration Detail</div>
+        <button class="modal-close-btn" aria-label="Close modal">✕ ESC</button>
+      </div>
+      <div class="modal-body" id="exploration-modal-body">
+        <!-- Dynamically Populated -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Standalone Script Engine (Works on file:// and http://) -->
+  <script src="./src/js/app.js"></script>
+</body>
+</html>
